@@ -1,0 +1,91 @@
+body{
+    margin:0;
+    padding :0;
+    
+}
+ 
+nav{
+    background-color: rgba(193, 125, 43, 0.393);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    color: beige;
+}
+.liste ul{
+    display: flex;
+    gap:50px;
+    margin:0;
+    padding: 0;
+}
+ .liste li{
+     list-style: none;
+     
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+    cursor: pointer;
+    }
+a:hover{
+    background-color: brown;
+    border-radius: 5px;
+}
+img{
+    width: 50px;
+}
+.photo{
+    display: flex;
+    gap:10px
+}
+header{
+    display: flex;
+    color: beige;
+    padding: 50px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: 70vh;
+    font-size: 50px;
+}
+.all{
+background-image: url('bg.jpg');
+    background-size:cover ;
+    background-position: center;
+    height: 90vh;
+}
+footer{
+     background-color: rgba(193, 125, 43, 0.393);
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     gap:6px;
+     padding: 10px 0;
+}
+footer div a {
+color:black !important; 
+}
+.presentation{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+.detaillé{
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: bisque;
+   
+}
+.presentation img{
+    height: 200px;
+    width: 200px;
+}
+.detaillé img{
+    height: 200px;
+    width: 200px;
+}
